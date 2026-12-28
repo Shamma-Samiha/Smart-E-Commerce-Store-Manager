@@ -1,0 +1,51 @@
+product_id,name,category,price,stock_qty,color,tags,description
+P101,Alder Leather Oxford - Black,Footwear,3650,18,Black,"formal shoe, dress shoes, office",These lace-up leather shoes have a smooth cap toe and a cushioned heel for long office days.
+P102,Alder Leather Oxford - Brown,Footwear,3850,3,Brown,"formal shoe, dress shoes, office",A burnished leather upper and a stitched cap toe give these lace-up shoes a classic finish.
+P103,Mira Leather Loafers - Black,Footwear,1950,22,Black,"slip-on shoe, formal shoes, flats",These flat leather shoes slip on easily and have a flexible sole for everyday wear.
+P104,Stride Runner - Black,Footwear,2450,12,Black,"running shoe, sports shoes, sneakers",These lightweight running shoes pair a breathable mesh upper with a foam midsole for short runs.
+P105,Stride Runner - Blue,Footwear,2550,26,Blue,"running shoe, sports shoes, sneakers",Reflective heel strips make these mesh running shoes easier to spot on evening runs.
+P106,Mira Leather Loafers - Tan,Footwear,2100,0,Tan,"slip-on shoe, formal shoes, flats",A soft leather lining and a low heel make these slip-on shoes comfortable for walking.
+P107,Tide Beach Sandals - Navy,Footwear,690,41,Navy,"sandals, beach, slides",Wide straps and quick-drying soles make these sandals handy for trips to the beach.
+P108,Tide Beach Sandals - Black,Footwear,750,5,Black,"sandals, beach, slides",These sandals have adjustable straps and textured footbeds for a snug fit.
+P109,AirFlex Trainer - Black,Footwear,2850,0,Black,"running shoe, sports shoes, sneakers",These running shoes use a padded ankle collar and a grooved rubber outsole for pavement runs.
+P110,Ridge Trail Runner - Black,Footwear,4250,16,Black,"running shoe, sports shoes, trail",Deep tread and a reinforced toe protect these running shoes on rocky trails.
+P111,EchoBud Mini Earbuds - Black,Electronics,1690,24,Black,"wireless earbuds, bluetooth, audio",These in-ear wireless earbuds include a pocket charging case and a built-in microphone for calls.
+P112,EchoBud Mini Earbuds - White,Electronics,1790,2,White,"wireless earbuds, bluetooth, audio",These wireless earbuds come with three sizes of silicone tips and a USB-C charging case.
+P113,EchoBud Pro Earbuds - Navy,Electronics,3490,0,Navy,"wireless earbuds, bluetooth, noise cancelling",Active noise cancellation helps these wireless earbuds reduce background hum on bus rides.
+P114,Drift Wireless Headphones - Black,Electronics,2990,15,Black,"bluetooth, over-ear headphones, audio",These over-ear Bluetooth headphones fold flat and have a padded headband.
+P115,Drift Wireless Headphones - Cream,Electronics,3290,9,Cream,"bluetooth, over-ear headphones, audio",Soft ear cushions and physical volume buttons make these Bluetooth headphones easy to use.
+P116,Volt Pocket Power Bank - Blue,Electronics,1450,32,Blue,"power bank, portable charger, usb-c",This 10000 mAh power bank has a USB-C port and four battery indicator lights.
+P117,Volt Max Power Bank - Black,Electronics,2690,4,Black,"power bank, portable charger, usb-c",This 20000 mAh power bank can charge two devices through separate USB ports.
+P118,Orbit Study Laptop - Silver,Electronics,54900,7,Silver,"laptop, computer, student",This 14-inch laptop comes with 8 GB of RAM and a 512 GB SSD for coursework.
+P119,Orbit Study Laptop Plus - Gray,Electronics,59900,11,Gray,"laptop, computer, student",This 15-inch laptop pairs 16 GB of RAM with a 512 GB SSD for multitasking.
+P120,Pico Wireless Mouse - White,Electronics,850,38,White,"mouse, computer, usb",This compact wireless mouse connects through a USB receiver stored under the battery cover.
+P121,Luma Desk Lamp - White,Home,1250,19,White,"led, reading light, desk lamp",This LED desk lamp has a flexible neck and three brightness settings for reading.
+P122,Luma Desk Lamp - Black,Home,1490,0,Black,"led, reading light, desk lamp",This rechargeable LED desk lamp has a folding arm and a touch dimmer.
+P123,Dawn Ceramic Mug - Sage,Home,390,53,Sage,"tea, coffee cup, mug",This glazed ceramic mug holds 320 ml and has a wide handle for a comfortable grip.
+P124,Dawn Ceramic Mug - Cream,Home,420,4,Cream,"tea, coffee cup, mug",A speckled glaze covers this 320 ml ceramic coffee mug with a rounded handle.
+P125,Nest Cotton Bedsheet - Blue,Home,1550,21,Blue,"double bed, cotton, bedding",This printed cotton bedsheet fits a double bed and comes with two matching pillowcases.
+P126,Nest Cotton Bedsheet - White,Home,1650,14,White,"double bed, cotton, bedding",This plain cotton bedsheet comes with two pillowcases and a deep hem for easy tucking.
+P127,Reed Storage Basket - Beige,Home,790,29,Beige,"woven, organizer, storage",Two loop handles make this woven basket easy to move between shelves.
+P128,Glassleaf Spice Jar Set - Clear,Home,990,17,Clear,"kitchen, spice jars, storage",Six clear glass spice jars come with screw lids and a sheet of writable labels.
+P129,Dewdrop Face Cleanser - Clear,Beauty,650,36,Clear,"skincare, face wash, gel",This 150 ml fragrance-free gel face wash comes in a pump bottle.
+P130,Dewdrop Foam Cleanser - White,Beauty,790,0,White,"skincare, face wash, foam",This 120 ml face wash dispenses a light foam through a pump top.
+P131,Petal Lip Tint - Rose,Beauty,490,25,Rose,"makeup, lip stain, tint",This rose lip tint has a sheer finish and a tapered applicator for precise edges.
+P132,Petal Lip Tint - Berry,Beauty,520,1,Berry,"makeup, lip stain, tint",This berry lip tint builds from a light stain to a deeper shade with a second coat.
+P133,Cloud Hand Cream - White,Beauty,350,42,White,"hand care, moisturizer, unscented",This unscented hand cream comes in a 50 ml tube sized for a handbag.
+P134,Bloom Makeup Brush Set - Pink,Beauty,1050,13,Pink,"makeup, brushes, tools",Five synthetic brushes for powder and eye makeup fit inside a zippered pouch.
+P135,Bloom Makeup Brush Set - Black,Beauty,1350,20,Black,"makeup, brushes, tools",This eight-piece synthetic brush set includes a flat foundation brush and a roll-up case.
+P136,Willow Cotton Kurti - Maroon,Clothing,1290,23,Maroon,"kurti, cotton, long sleeve",This breathable cotton kurti has long sleeves and side slits for easy movement.
+P137,Willow Cotton Kurti - Black,Clothing,1390,0,Black,"kurti, cotton, long sleeve",Tonal embroidery frames the round neckline of this long-sleeved cotton kurti.
+P138,Harbor Crew T-Shirt - White,Clothing,550,46,White,"cotton, casual, tee",This short-sleeved cotton tee has a ribbed crew neck and a relaxed fit.
+P139,Harbor Crew T-Shirt - Black,Clothing,590,5,Black,"cotton, casual, tee",This cotton crew neck tee has reinforced shoulder seams and a straight hem.
+P140,Harbor Crew T-Shirt - Olive,Clothing,650,30,Olive,"cotton, casual, tee",A chest pocket adds a practical detail to this relaxed cotton crew neck tee.
+P141,Northline Hoodie - Gray,Clothing,1590,27,Gray,"winter, fleece, pullover",This fleece pullover hoodie has a roomy front pocket and ribbed cuffs.
+P142,Northline Hoodie - Navy,Clothing,1750,12,Navy,"winter, fleece, pullover",A double-layer hood and brushed fleece lining add warmth to this pullover hoodie.
+P143,Meadow Wide Leg Trousers - Beige,Clothing,1190,18,Beige,"pants, trousers, casual",These wide leg trousers have an elastic back waistband and two side pockets.
+P144,Roam Laptop Backpack - Black,Accessories,1890,16,Black,"backpack, laptop bag, travel",This 20 litre backpack has a padded sleeve for a 15-inch laptop and two bottle pockets.
+P145,Roam Laptop Backpack - Olive,Accessories,2150,0,Olive,"backpack, laptop bag, travel",This 22 litre backpack fits a 15-inch laptop and includes a removable rain cover.
+P146,Sable Leather Wallet - Brown,Accessories,950,28,Brown,"wallet, leather, bifold",This slim leather bifold wallet holds six cards and has a separate compartment for notes.
+P147,Sable Leather Wallet - Black,Accessories,1090,3,Black,"wallet, leather, bifold",This leather bifold wallet has eight card slots and a snap coin pocket.
+P148,Cove Canvas Tote - Cream,Accessories,490,35,Cream,"tote bag, canvas, shopping",This washable canvas tote bag has long shoulder straps and an inside key loop.
+P149,Cove Canvas Tote - Blue,Accessories,590,0,Blue,"tote bag, canvas, shopping",A zippered top keeps books and small purchases secure inside this canvas tote bag.
+P150,Meridian Analog Watch - Silver,Accessories,2490,10,Silver,"watch, wristwatch, analog",This analog wristwatch has a steel mesh strap and a small date window.
