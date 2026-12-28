@@ -47,3 +47,50 @@ print("Negative stock:", (products["stock_qty"] < 0).sum())
 print("Out of stock:", (products["stock_qty"] == 0).sum())
 print("Low stock:", products["stock_qty"].between(1, 5).sum())
 
+
+# -------------------------------------
+
+
+
+# Sales data exploration
+print("Sales Data")
+print(sales.head(10))
+
+print("Dataset shape:", sales.shape)
+
+sales.info()
+
+
+# Convert date column to datetime
+sales["date"] = pd.to_datetime(sales["date"], errors="coerce") # All invalid dates turns into NaT
+
+
+
+# Check sales period
+
+print("Start date:", sales["date"].min())
+print("End date:", sales["date"].max())
+
+
+# Check missing values and duplicates
+print("Missing values:")
+print(sales.isnull().sum())
+
+
+
+
+# Check sales quantity
+
+print("Total units sold:", sales["units_sold"].sum())
+print("Negative sales:", (sales["units_sold"] < 0).sum())
+
+
+
+# Check invalid product IDs
+sales_ids = set(sales["product_id"])
+product_ids = set(products["product_id"])
+
+invalid_ids = sales_ids - product_ids
+
+print("Invalid product IDs:", len(invalid_ids))
+
