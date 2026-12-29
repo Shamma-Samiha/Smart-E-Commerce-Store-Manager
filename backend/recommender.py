@@ -28,3 +28,78 @@ class ProductRecommender:
             self.products["combined_text"]
         )
 
+
+
+
+
+    def search(self, query, max_price=None, category=None, top_k=5):
+
+        # Convert search query into a vector
+        query_vector = self.vectorizer.transform([query])
+
+        # Calculate similarity scores
+        scores = cosine_similarity(
+            query_vector, self.tfidf_matrix
+        ).flatten()
+
+        # Add scores to a copy of the product data
+        results = self.products.copy()
+        results["similarity_score"] = scores
+
+        # Remove products with no matching terms
+        results = results[results["similarity_score"] > 0]
+
+        # Filter by price
+        if max_price is not None:
+
+            results = results[results["price"] <= max_price]
+
+        # Filter by category
+        if category is not None:
+            results = results[
+                results["category"].str.lower() == category.lower()
+            ]
+
+        # Handle empty results
+        if results.empty:
+            return {
+                "message": "No matching products found.",
+                "products": []
+            }
+
+        # Get the highest ranked products
+        results = results.sort_values(
+            by="similarity_score", ascending=False
+        ).head(top_k)
+
+        columns = ["product_id", "name", "price", "similarity_score"]
+
+        return {
+            "message": "Products found.",
+            "products": results[columns].to_dict(orient="records")
+        }
+
+
+
+
+if __name__ == "__main__":
+    recommender = ProductRecommender()
+
+    # result = recommender.search("black leather shoe", category="Footwear")
+    # result = recommender.search("black shoe", max_price=3000)
+
+    # Searching with multiple conditions
+    # result = recommender.search(
+    # "black shoe",
+    # max_price=3000,
+    # category="Footwear",
+    # top_k=3
+    # )
+
+    result = recommender.search("spaceship")
+    # result = recommender.search("wireless earbuds")
+
+    print(result["message"])
+
+    for product in result["products"]:
+        print(product)
