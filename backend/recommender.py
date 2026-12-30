@@ -42,13 +42,46 @@ class ProductRecommender:
             query_vector, self.tfidf_matrix
         ).flatten()
 
+        return self._rank_products(scores, max_price, category, top_k)
+
+    def similar(self, product_id, max_price=None, category=None, top_k=5):
+
+        # Find the selected product
+        selected = self.products[self.products["product_id"] == product_id]
+
+        if selected.empty:
+            raise ValueError("Product not found.")
+
+        # Get the selected product vector
+        index = selected.index[0]
+        product_vector = self.tfidf_matrix[index]
+
+        # Calculate similarity scores
+        scores = cosine_similarity(
+            product_vector, self.tfidf_matrix
+        ).flatten()
+
+        return self._rank_products(
+            scores, max_price, category, top_k, exclude_id=product_id
+        )
+
+
+
+    def _rank_products(self, scores, max_price, category, top_k, exclude_id=None):    
+
+
         # Add scores to a copy of the product data
         results = self.products.copy()
         results["similarity_score"] = scores
 
+        # Exclude the selected product
+        if exclude_id is not None:
+            results = results[results["product_id"] != exclude_id]
+
         # Remove products with no matching terms
         results = results[results["similarity_score"] > 0]
 
+        # Filtering
         # Filter by price
         if max_price is not None:
 
@@ -80,12 +113,12 @@ class ProductRecommender:
         }
 
 
-
+#   Testing
 
 if __name__ == "__main__":
-    recommender = ProductRecommender()
+     recommender = ProductRecommender()
 
-    # result = recommender.search("black leather shoe", category="Footwear")
+     result = recommender.search("black leather shoe", category="Footwear")
     # result = recommender.search("black shoe", max_price=3000)
 
     # Searching with multiple conditions
@@ -96,10 +129,26 @@ if __name__ == "__main__":
     # top_k=3
     # )
 
-    result = recommender.search("spaceship")
+    # result = recommender.search("spaceship")
     # result = recommender.search("wireless earbuds")
 
-    print(result["message"])
 
-    for product in result["products"]:
+
+    # Find similar products
+    # result = recommender.similar("P101")
+    
+    # Similar Products with Filters
+    # result = recommender.similar(
+    # "P101",
+    # max_price=3000,
+    # category="Footwear",
+    # top_k=3
+    # )
+
+    # result = recommender.similar("P999")
+
+
+     print(result["message"])
+
+     for product in result["products"]:
         print(product)
