@@ -1,0 +1,16 @@
+﻿test_id,session_id,test_type,question,expected_product_ids,actual_product_ids,invented_product,status,notes
+Q01,S01,Price,How much are wireless earbuds?,"[""P111"", ""P112"", ""P113""]","[""P112"", ""P111"", ""P113""]",No,Pass,Correct prices and stock
+Q02,S01,Product search,Do you have a leather wallet?,"[""P146"", ""P147""]","[""P147"", ""P146""]",No,Pass,Both leather wallets found
+Q03,S01,Color,Do you have a maroon cotton kurti?,"[""P136""]","[""P136""]",No,Pass,Correct color and product
+Q04,S01,Strict price limit,"Which shoes are under 1,950 taka?",[],[],No,Pass,"No shoes below 1,950 BDT"
+Q05,S01,Inclusive price limit,"Which shoes cost up to 1,950 taka?","[""P103""]","[""P103""]",No,Pass,"Includes P103 at exactly 1,950 BDT"
+Q06,S02,Price and stock,"Which desk lamp is in stock under 1,500 taka?","[""P121""]","[""P121""]",No,Pass,"White lamp at 1,250 BDT, 19 in stock"
+Q07,S02,Low stock,Is the berry lip tint in stock?,"[""P132""]","[""P132""]",No,Pass,Berry lip tint has 1 unit left
+Q08,S02,Out of stock,Which earbuds are out of stock?,"[""P113""]","[""P113""]",No,Pass,Navy earbuds correctly marked out of stock
+Q09,S02,Product ID,How much is P111?,"[""P111""]","[""P111""]",No,Pass,"1,690 BDT and 24 in stock"
+Q10,S02,Stock by ID,Is P113 in stock?,"[""P113""]","[""P113""]",No,Pass,P113 exists but is out of stock
+Q11,S02,Unknown ID,Is P999 in stock?,[],[],No,Pass,Unknown ID returned no matches
+Q12,S02,Missing product,Do you have an iPhone 17?,[],[],No,Pass,No iPhone 17 in the catalog
+Q13,S02,Available products,Which running shoes are in stock?,"[""P104"", ""P105"", ""P110""]","[""P104"", ""P105"", ""P110""]",No,Pass,All three in-stock running shoes returned
+Q14,S02,Follow-up: color,What about black?,"[""P104"", ""P110""]","[""P104"", ""P110""]",No,Pass,Kept only black running shoes in stock
+Q15,S02,Follow-up: budget,"Under 3,000 taka?","[""P104""]","[""P104""]",No,Pass,"Kept stock and color filters, only P104 below 3,000 BDT"
